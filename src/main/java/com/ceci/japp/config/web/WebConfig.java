@@ -13,7 +13,7 @@ public class WebConfig implements WebMvcConfigurer {
     public void configureApiVersioning(ApiVersionConfigurer configurer) {
         configurer
                 .useMediaTypeParameter(MediaType.parseMediaType("application/vnd.japp+json"),"v")
-                .addSupportedVersions("1.0","2.0","3.0","4.0")
+                .addSupportedVersions("1.0","2.0","2.5","4.0")
                 .setDefaultVersion("1.0")
                 .detectSupportedVersions(false);
     }

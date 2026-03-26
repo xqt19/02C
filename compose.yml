@@ -8,4 +8,4 @@ services:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: japp
     volumes:
-      - /home/xqt19/farimba/01_Cecilia/intellij-workspace/udemy/02C/src/main/resources/sql/mysql:/var/lib/mysql
+      - /home/xqt19/farimba/01/02C/src/main/resources/sql/mysql:/var/lib/mysql
